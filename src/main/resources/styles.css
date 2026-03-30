@@ -1,0 +1,94 @@
+/*
+   Daniel Fijalka
+   CMSC-5633
+   Final Project Stylesheet
+   Theme: Modern Dark Glassmorphism
+*/
+
+/* Global Styles */
+.root {
+    -fx-font-family: 'Segoe UI', 'Roboto', 'Helvetica', sans-serif;
+    -fx-background-color: #1e1e1e; /* Dark dashboard background */
+}
+
+/* Glassmorphism for Dashboard Cards and Device Display Boxes */
+.device-card, .display-box {
+    -fx-background-color: rgba(45, 45, 45, 0.5); /* Translucent frosted glass */
+    -fx-background-radius: 20;
+    -fx-border-color: rgba(255, 255, 255, 0.1); /* Subtle edge highlight */
+    -fx-border-width: 1.5;
+    -fx-border-radius: 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.6), 20, 0, 0, 10); /* Deep shadow for depth */
+}
+
+/* Card Hover Effect */
+.device-card:hover {
+    -fx-background-color: rgba(60, 60, 60, 0.7);
+    -fx-border-color: rgba(0, 255, 0, 0.4); /* Subtle green glow on interaction */
+    -fx-cursor: hand;
+}
+
+/* Unified Preset Button Style - Sized to fit one row in modals */
+.preset-button {
+    -fx-font-size: 12px;
+    -fx-min-width: 110px; /* Reduced width to ensure single-row layout */
+    -fx-background-color: #0066cc;
+    -fx-text-fill: white;
+    -fx-padding: 8px; /* Slimmer padding for a modern look */
+    -fx-background-radius: 10;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.preset-button:hover {
+    -fx-background-color: #0077ee;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+/* Status Label and Glow Effects */
+.status-label-on {
+    -fx-text-fill: #00ff00; /* Active Green */
+    -fx-font-weight: bold;
+}
+
+.status-label-off {
+    -fx-text-fill: #ffaa00; /* Warning/Inactive Amber */
+}
+
+.icon-glow-on {
+    -fx-text-fill: #00ff00;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 255, 0, 0.8), 15, 0.5, 0, 0); /* Outer bloom */
+}
+
+.icon-glow-off {
+    -fx-text-fill: #555555;
+    -fx-effect: null;
+}
+
+/* Thermostat Specific Mode Colors */
+.status-heating {
+    -fx-text-fill: #ff4444; /* Heat Red */
+    -fx-effect: dropshadow(one-pass-box, #ff4444, 10, 0, 0, 0);
+}
+
+.status-cooling {
+    -fx-text-fill: #4444ff; /* Cool Blue */
+    -fx-effect: dropshadow(one-pass-box, #4444ff, 10, 0, 0, 0);
+}
+
+/* Sidebar Styling */
+.sidebar {
+    -fx-background-color: rgba(37, 37, 37, 0.9);
+    -fx-border-color: #333333;
+    -fx-border-width: 0 0 0 1;
+}
+
+/* Utility UI Elements */
+.separator .line {
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+}
+
+.scroll-bar {
+    -fx-background-color: transparent;
+}
